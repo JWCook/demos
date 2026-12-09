@@ -22,3 +22,10 @@ docker compose up -d --build
 * Verify sync:
     * Set `services.sync.log.appender.file.logOnSuccess` to `true`
     * Go to [about:sync-log](about:sync-log)
+
+
+# Firefox for Android
+* Open Firefox for Android → ☰ → Settings → About Firefox
+* Tap the Firefox icon 5 times to enable Developer Mode
+* Go back to the main Settings screen -> Sync debug
+* Enter server URL under "Custom Sync server"
